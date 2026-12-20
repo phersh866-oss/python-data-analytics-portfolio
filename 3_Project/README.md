@@ -121,3 +121,72 @@ plt.show()
 - Excel sits firmly in second place for most of the year around 41%–43%, dips through the autumn to roughly 34% in November, and rebounds to around 38% by December—still well ahead of Tableau, Python, and SAS.
 - Tableau and Python track closely together in the mid-to-upper 20% range throughout the year, with Python briefly spiking above 30% in August and both finishing near 27% in December.
 - SAS consistently has the lowest demand among the five skills (hovering around 17%–22%), with a slight late-year uptick toward nearly 20% in December.
+
+## 3. How well do jobs and skills pay for Data Analysts?
+
+### Salary Analysis for Data Nerds
+
+#### Visualize Data
+
+```python
+
+sns.boxplot(data = df_US_top_6, x = 'salary_year_avg', y = 'job_title_short', order = job_order)
+
+ax = plt.gca()
+
+ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda x, pos: f'${int(x/1000)}K'))
+
+plt.show()
+
+```
+
+#### Results
+
+![Salary Distributions of Data Jobs in the US](./images/salary_boxplot.png)
+
+#### Insights
+
+- All six data roles exhibit strongly right-skewed salary distributions, with dense clusters of high-end outliers extending well past the upper whiskers—demonstrating that top-tier earners exist across every title, even at non-senior levels.
+
+- Data Scientist roles display the widest overall spread and the highest single outlier on the chart (approaching $585K), indicating that mid-level Data Scientists in high-paying sectors or specialized niches can out-earn the vast majority of senior peers.
+
+- Standard Data Scientist and Data Engineer roles both command higher median salaries and wider interquartile ranges than Senior Data Analyst positions, highlighting a structural pay premium for engineering and modeling skill sets over senior-level analytics.
+
+- The compensation gap between entry/mid-level and senior tiers is most pronounced in the Data Analyst track, where advancing to Senior Data Analyst noticeably shifts the entire interquartile range upward, whereas Senior Data Engineer and Senior Data Scientist show substantial overlap with their non-senior counterparts.
+
+# The Analysis
+## 3. How well do jobs and skills pay for Data
+### Highest Paid & Most Demanded Skills for Data Analysts
+
+#### Visualize Data
+
+```python
+
+# Top 10 Highest Paid Skills for Data Analyst
+# ax[0] plots on dataframe df_DA_top_pay on the top
+# x and y axis are reveresd
+sns.barplot(data = df_DA_top_pay, x = 'median', y = df_DA_top_pay.index, ax = ax[0], hue = 'median', palette = 'dark:b_r')
+
+# Top 10 Most In-Demand Skills for Data Analyst
+# ax[1] plots on dataframe df_DA_skills on the bottom
+# x and y axis are reveresd
+sns.barplot(data = df_DA_skills, x = 'median', y = df_DA_skills.index, ax = ax[1], hue = 'median', palette = 'light:b')
+
+plt.show()
+
+```
+
+#### Results
+
+![The Highest Paid & Most In-Demand Skills for Data Analysts in the US](./images/Highest_Paid_and%20Most_In_Demand_Skills_for_Data_Analysts_in_the_US.png)
+
+*Two separate bar graphs visualizing the highest paid skills and most in-demand skills for data analysts in the US.*
+
+#### Insights:
+
+- The top chart shows that specialized technical, DevOps, and AI/infrastructure skills—led by dplyr (near $195K), bitbucket, gitlab, solidity, and hugging face—carry the highest median salaries, all sitting roughly between $145K and $200K.
+
+- The bottom chart shows that the most in-demand skills—including python, tableau, r, sql server, sql, and excel—cluster in a much tighter median salary band around $80K to $97K, reinforcing their role as baseline hiring requirements rather than top pay drivers.
+
+- There is zero overlap between the two lists, with roughly a $50K to $100K gap separating the top-paying tools from the most requested ones; pairing core analytics and BI tools with selective higher-tier skills (such as python, r, or cloud/ML-adjacent workflows) is a practical way to broaden both marketability and ceiling pay.
+
