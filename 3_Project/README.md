@@ -172,7 +172,7 @@ plt.show()
 
 ### Results
 
-![Trending Top Skills for Data Analysts in the US](3_Project/images/skill_trend_DA.png)
+![Trending Top Skills for Data Analysts in the US](./images/skill_trend_DA.png)
 
 *Bar graph visualizing the trending top skills for data analysts in the US in 2023.*
 
@@ -205,7 +205,7 @@ plt.show()
 
 #### Results
 
-![Salary Distributions of Data Jobs in the US](3_Project/images/salary_boxplot.png)
+![Salary Distributions of Data Jobs in the US](./images/salary_boxplot.png)
 
 #### Insights
 
@@ -243,7 +243,7 @@ plt.show()
 
 #### Results
 
-![The Highest Paid & Most In-Demand Skills for Data Analysts in the US](3_Project/images/Highest_Paid_and%20Most_In_Demand_Skills_for_Data_Analysts_in_the_US.png)
+![The Highest Paid & Most In-Demand Skills for Data Analysts in the US](./images/Highest_Paid_and%20Most_In_Demand_Skills_for_Data_Analysts_in_the_US.png)
 
 *Two separate bar graphs visualizing the highest paid skills and most in-demand skills for data analysts in the US.*
 
@@ -256,7 +256,7 @@ plt.show()
 - There is zero overlap between the two lists, with roughly a $50K to $100K gap separating the top-paying tools from the most requested ones; pairing core analytics and BI tools with selective higher-tier skills (such as python, r, or cloud/ML-adjacent workflows) is a practical way to broaden both marketability and ceiling pay.
 
 # The Analysis
-## What is the most optimal skill to learn for Data Analysts?
+## 4. What are the most optimal skills to learn for Data Analysts?
 
 #### Visualize Data
 
@@ -271,7 +271,7 @@ plt.show()
 
 #### Results
 
-![Most Optimal Skills for Data Analysts in the US](3_Project/images/Most_Optimal_Skills_for_Data_Analysts_in_the_US.png)
+![Most Optimal Skills for Data Analysts in the US](./images/Most_Optimal_Skills_for_Data_Analysts_in_the_US.png)
 
 *A scatter plot visualizing the most optimal skills (high paying & high demand) for data analysts in the US.*
 
