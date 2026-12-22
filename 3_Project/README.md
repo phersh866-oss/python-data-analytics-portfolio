@@ -113,7 +113,7 @@ plt.show()
 
 ### Results
 
-![Visualization of Top Skills for Data Nerds](images/skill_demand_all_data_roles.png)
+![Visualization of Top Skills for Data Nerds](3_Project/images/skill_demand_all_data_roles.png)
 
 
 ### Insights
@@ -172,7 +172,7 @@ plt.show()
 
 ### Results
 
-![Trending Top Skills for Data Analysts in the US](./images/skill_trend_DA.png)
+![Trending Top Skills for Data Analysts in the US](3_Project/images/skill_trend_DA.png)
 
 *Bar graph visualizing the trending top skills for data analysts in the US in 2023.*
 
@@ -184,6 +184,8 @@ plt.show()
 - SAS consistently has the lowest demand among the five skills (hovering around 17%–22%), with a slight late-year uptick toward nearly 20% in December.
 
 ## 3. How well do jobs and skills pay for Data Analysts?
+
+View my notebook with detailed steps here: [4_Salary_Analysis](./4_Salary_Analysis.ipynb)
 
 ### Salary Analysis for Data Nerds
 
@@ -203,7 +205,7 @@ plt.show()
 
 #### Results
 
-![Salary Distributions of Data Jobs in the US](./images/salary_boxplot.png)
+![Salary Distributions of Data Jobs in the US](3_Project/images/salary_boxplot.png)
 
 #### Insights
 
@@ -217,6 +219,8 @@ plt.show()
 
 # The Analysis
 ## 3. How well do jobs and skills pay for Data
+
+
 ### Highest Paid & Most Demanded Skills for Data Analysts
 
 #### Visualize Data
@@ -239,7 +243,7 @@ plt.show()
 
 #### Results
 
-![The Highest Paid & Most In-Demand Skills for Data Analysts in the US](./images/Highest_Paid_and%20Most_In_Demand_Skills_for_Data_Analysts_in_the_US.png)
+![The Highest Paid & Most In-Demand Skills for Data Analysts in the US](3_Project/images/Highest_Paid_and%20Most_In_Demand_Skills_for_Data_Analysts_in_the_US.png)
 
 *Two separate bar graphs visualizing the highest paid skills and most in-demand skills for data analysts in the US.*
 
@@ -267,7 +271,7 @@ plt.show()
 
 #### Results
 
-![Most Optimal Skills for Data Analysts in the US](./images/Most_Optimal_Skills_for_Data_Analysts_in_the_US.png)
+![Most Optimal Skills for Data Analysts in the US](3_Project/images/Most_Optimal_Skills_for_Data_Analysts_in_the_US.png)
 
 *A scatter plot visualizing the most optimal skills (high paying & high demand) for data analysts in the US.*
 
