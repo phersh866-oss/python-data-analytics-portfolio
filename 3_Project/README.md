@@ -258,6 +258,8 @@ plt.show()
 # The Analysis
 ## 4. What are the most optimal skills to learn for Data Analysts?
 
+View my notebook with detailed steps here: [5_Optimal_Skills](./5_Optimal_Skills.ipynb).
+
 #### Visualize Data
 
 ```python
